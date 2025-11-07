@@ -1,0 +1,277 @@
+/* ===== DETAIL PAGE STYLES ===== */
+
+.detail-page {
+  padding: 2rem 0;
+}
+
+/* ===== LOADING & ERROR ===== */
+.loading-container,
+.error-container {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #e2e8f0;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error-container {
+  background: #fed7d7;
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+
+.error-message {
+  color: #c53030;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.btn-retry,
+.btn-back {
+  background: #e53e3e;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  margin: 0.5rem;
+}
+
+.btn-back {
+  background: #718096;
+}
+
+.btn-retry:hover,
+.btn-back:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== DETAIL CONTAINER ===== */
+.detail-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.btn-back-top {
+  background: #edf2f7;
+  color: #2d3748;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  margin-bottom: 2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-back-top:hover {
+  background: #e2e8f0;
+  transform: translateX(-5px);
+}
+
+/* ===== DETAIL CONTENT ===== */
+.detail-content {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+/* Image Section */
+.detail-image-section {
+  background: #f7fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.detail-image {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Info Section */
+.detail-info-section {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.detail-title {
+  font-size: 2.5rem;
+  color: #2d3748;
+  margin: 0;
+  font-weight: 700;
+}
+
+.detail-category {
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+.detail-category span {
+  color: #2d3748;
+  font-weight: 600;
+}
+
+/* Price */
+.detail-price {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.price-label {
+  font-size: 1.1rem;
+  color: #718096;
+}
+
+.price-value {
+  font-size: 2.5rem;
+  color: #48bb78;
+  font-weight: 700;
+}
+
+/* Badge */
+.detail-badge {
+  margin: 0.5rem 0;
+}
+
+.badge-natural,
+.badge-hybrid {
+  display: inline-block;
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.badge-natural {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.badge-hybrid {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+/* Fields */
+.detail-field {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.field-label {
+  font-weight: 600;
+  color: #4a5568;
+  min-width: 120px;
+}
+
+.field-value {
+  color: #2d3748;
+}
+
+/* Description */
+.detail-description {
+  margin-top: 1rem;
+  padding: 1.5rem;
+  background: #f7fafc;
+  border-radius: 12px;
+}
+
+.detail-description h3 {
+  color: #2d3748;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.detail-description p {
+  color: #4a5568;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Actions */
+.detail-actions {
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+
+.btn-edit-detail {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s;
+  width: 100%;
+}
+
+.btn-edit-detail:hover {
+  background: #5a67d8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .detail-content {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .detail-image-section {
+    padding: 1.5rem;
+  }
+
+  .detail-info-section {
+    padding: 1.5rem;
+  }
+
+  .detail-title {
+    font-size: 2rem;
+  }
+
+  .price-value {
+    font-size: 2rem;
+  }
+
+  .field-label {
+    min-width: 100px;
+  }
+}
+
